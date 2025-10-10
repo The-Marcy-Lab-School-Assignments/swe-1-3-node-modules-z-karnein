@@ -2,4 +2,8 @@ const onlyOne = () => {
   return 'I stand alone.';
 };
 
-module.exports = onlyOne;
+const anotherFunction = () => {
+  return "No, you don't.";
+};
+
+export { onlyOne, anotherFunction}
