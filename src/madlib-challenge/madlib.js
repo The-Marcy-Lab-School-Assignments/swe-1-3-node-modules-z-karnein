@@ -1,6 +1,8 @@
-const madlib = (profession, name, verb, pet, storyContinues) => {
+
+
+  const madlib = (profession, name, verb, pet, storyContinues) => {
   console.log(`There once was a ${profession} named ${name}.`);
-  console.log(`Every day, ${name} would practice ${verb} with their pet${pet} by their side.`);
+  console.log(`Every day, ${name} would practice ${verb} with their pet ${pet} by their side.`);
 
   if (storyContinues) {
     console.log(`Suddenly, ${name} discovered a hidden talent that no one knew about, and everything changed!`);
@@ -11,4 +13,9 @@ const madlib = (profession, name, verb, pet, storyContinues) => {
   console.log('The end.');
 };
 
-export default madlib;
+module.exports = madlib;
+
+
+
+
+

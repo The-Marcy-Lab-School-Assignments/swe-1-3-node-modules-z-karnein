@@ -1,9 +1,11 @@
-const onlyOne = () => {
+
+// export { onlyOne, anotherFunction}
+export const onlyOne = () => {
   return 'I stand alone.';
 };
 
-const anotherFunction = () => {
+export const anotherFunction = () => {
   return "No, you don't.";
 };
 
-export { onlyOne, anotherFunction}
+
