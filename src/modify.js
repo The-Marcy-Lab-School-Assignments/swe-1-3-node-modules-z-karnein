@@ -1,10 +1,10 @@
 
-// export { onlyOne, anotherFunction}
-export const onlyOne = () => {
+export { onlyOne, anotherFunction}
+ const onlyOne = () => {
   return 'I stand alone.';
 };
 
-export const anotherFunction = () => {
+ const anotherFunction = () => {
   return "No, you don't.";
 };
 
